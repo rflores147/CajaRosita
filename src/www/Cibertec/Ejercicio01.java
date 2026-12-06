@@ -64,7 +64,7 @@ public class Ejercicio01 {
 		lblNewLabel_1.setBounds(10, 70, 66, 12);
 		frmMochila.getContentPane().add(lblNewLabel_1);
 		
-		btnNewButton = new JButton("PROCESAR");
+		btnNewButton = new JButton("EJECUTAR");
 		btnNewButton.setBounds(295, 22, 112, 20);
 		frmMochila.getContentPane().add(btnNewButton);
 		
